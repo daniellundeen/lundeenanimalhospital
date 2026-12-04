@@ -144,6 +144,10 @@ address strong { color: var(--black); }
 .visit__map { border-radius: 10px; overflow: hidden; background: var(--stone); border: 2px solid var(--black); }
 .visit__map iframe { width: 100%; height: 16rem; border: 0; }
 
+.pay { margin: 0 0 2rem; }
+.pay h3 { font-size: var(--step-1); line-height: 1.2; }
+.pay p { margin: .5rem 0 0; color: var(--muted); max-width: 44ch; }
+
 /* Emergencies */
 .emerg { background: var(--black); color: #E9E2DE; padding-block: clamp(3rem, 7vw, 5.5rem); }
 .emerg .section-title { color: var(--white); }
