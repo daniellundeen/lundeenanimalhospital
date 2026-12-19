@@ -4,7 +4,7 @@
   "placeId": "ChIJAYkGGNLt4YcRL0Iu_JMb6PQ",
   "businessStatus": "OPERATIONAL",
   "timezone": "America/Chicago",
-  "checked": "2026-12-18T16:14:29Z",
+  "checked": "2026-12-19T15:27:59Z",
   "weekly": {
     "0": [],
     "1": [
@@ -45,6 +45,7 @@
     ]
   },
   "special": {
-    "2026-12-24": []
+    "2026-12-24": [],
+    "2026-12-25": []
   }
 }
